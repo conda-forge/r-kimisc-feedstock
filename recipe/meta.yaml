@@ -1,4 +1,4 @@
-{% set version = "1.0.1" %}
+{% set version = "1.1.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/kimisc_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/kimisc/kimisc_{{ version }}.tar.gz
-  sha256: 8dd7f842544267ceb7fe0a0aaae778bdfd48d09d137cfe1232024c82d8e0e56e
+  sha256: 2986b0b49d0a163551742badc2bdfbdc66731be6ab617d51ebf5b6197b3a3b01
 
 build:
   noarch: generic
